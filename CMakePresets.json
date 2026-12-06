@@ -7,7 +7,8 @@
             "binaryDir": "${sourceDir}/build/",
             "installDir": "${sourceDir}/install/",
             "cacheVariables": {
-                "DEBUG":"ON"
+                "DEBUG":"ON",
+                "CMAKE_INSTALL_PREFIX": "${sourceDir}/install/"
             }
         }
     ]

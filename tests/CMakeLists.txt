@@ -5,7 +5,7 @@ function(add_test_zisezicai name)
     add_executable(${name}Test)
     target_sources(${name}Test PRIVATE ${name}Test.cpp)
     target_include_directories(${name}Test PRIVATE ${CMAKE_SOURCE_DIR}/include)
-    target_link_libraries(${name}Test PRIVATE zisezicai-algorithm-data-structure)
+    target_link_libraries(${name}Test PRIVATE zisezicaiAlgorithmDataStructure)
 
     add_test(
         NAME ${name}Test
