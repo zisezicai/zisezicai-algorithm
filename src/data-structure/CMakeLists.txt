@@ -6,6 +6,7 @@ target_sources(zisezicai-algorithm-data-structure
     BASE_DIRS ${CMAKE_CURRENT_SOURCE_DIR}
     FILES
       tree/DisjointSetUnion.cpp
+      array/BinaryIndexedTrees.cpp
 )
 
 target_include_directories(zisezicai-algorithm-data-structure PUBLIC 

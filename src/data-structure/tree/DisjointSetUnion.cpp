@@ -1,6 +1,6 @@
 #include "DisjointSetUnion.h"
 
-using namespace zisezicai::algorithms::data_structure;
+using zisezicai::algorithms::data_structure::DisjointSetUnion;
 
 DisjointSetUnion::DisjointSetUnion(int n)
 {

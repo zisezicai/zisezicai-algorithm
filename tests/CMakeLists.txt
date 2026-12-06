@@ -1,11 +1,18 @@
 #sb zisezicai调试用的
 
-add_executable(tests)
-target_sources(tests PRIVATE tests.cpp)
-target_include_directories(tests PRIVATE ${CMAKE_SOURCE_DIR}/include)
-target_link_libraries(tests PRIVATE zisezicai-algorithm-data-structure)
 
-add_test(
-    NAME tests
-    COMMAND tests
-)
+function(add_test_zisezicai name)
+    add_executable(${name}Test)
+    target_sources(${name}Test PRIVATE ${name}Test.cpp)
+    target_include_directories(${name}Test PRIVATE ${CMAKE_SOURCE_DIR}/include)
+    target_link_libraries(${name}Test PRIVATE zisezicai-algorithm-data-structure)
+
+    add_test(
+        NAME ${name}Test
+        COMMAND ${name}Test
+    )
+
+endfunction()
+
+add_test_zisezicai(DisjointSetUnion)
+add_test_zisezicai(BinaryIndexedTrees)

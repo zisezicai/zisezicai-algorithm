@@ -11,10 +11,9 @@ if(DEBUG)
 
 
   set(CMAKE_EXPORT_COMPILE_COMMANDS ON)#clangd!!!
-
-  add_subdirectory(tests)#添加调试
+  
   enable_testing()
-
+  add_subdirectory(tests)#添加调试
 endif()
 
 add_subdirectory(src)
